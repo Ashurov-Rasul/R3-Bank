@@ -3,7 +3,12 @@
 **SFT6212 · Design Patterns · Topic 23 — Online Banking and Fraud Detection System**
 
 R³ Bank is a local banking simulator built with Python, Flask, SQLAlchemy and SQLite. Follow a transfer from the customer's screen to the manager's review queue, then inspect the sequence of design patterns used to process it. The customer interface supports English, Russian and Kazakh.
+## 🎥 Project Video Presentation
 
+Watch our project demonstration, including banking features,
+fraud detection and the implementation of 12 design patterns.
+
+[▶️ Watch R³ Bank Presentation on YouTube](https://youtu.be/JX4ioraapPM)
 ![Customer dashboard with card balance, transfers and spending breakdown](docs/preview/desktop.png)
 
 ## Quick start
